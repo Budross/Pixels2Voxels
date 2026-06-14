@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>3D Pixel Art Editor</title>
-    <script type="module" crossorigin src="./assets/index-Bp2Yyv3t.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-u-lmm2QF.css">
+    <script type="module" crossorigin src="./assets/index-D3f22iru.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BOtei5B6.css">
   </head>
   <body>
     <div id="app">
@@ -64,11 +64,10 @@
         </div>
 
         <div class="help-section">
-          <h3>Important: Saving & Limitations</h3>
+          <h3>Important: Saving & History</h3>
           <ul>
-            <li><strong>Auto-save:</strong> Your project automatically saves to your browser's storage every second. This works great for small to medium projects!</li>
-            <li><strong>Size limit (~4MB):</strong> Browser storage has a limit of approximately 4MB. If your project has many voxels and exceeds this threshold, auto-save will stop working. <strong>Always use the "Save" button in the File section to download a .json backup</strong> for important or large projects to prevent data loss.</li>
-            <li><strong>Undo/Redo history:</strong> Your undo/redo history is stored per-session only and will reset when you refresh the page. Make sure to save your work before closing the browser!</li>
+            <li><strong>Auto-save:</strong> Your project automatically saves to your local file system as you work. You can also manually use the "Save" button in the File section to create named project backups.</li>
+            <li><strong>Undo/Redo history:</strong> Your undo/redo history is stored per-session only and will reset when you close the application.</li>
           </ul>
         </div>
 
@@ -102,6 +101,16 @@
             <li><strong>Build:</strong> Used for creating the actual 3D shape by stacking or removing cube blocks.</li>
             <li><strong>Chamfer:</strong> Modifies the sharp edges of blocks to create slanted, flat diagonal slopes.</li>
             <li><strong>Fillet:</strong> Modifies the sharp edges of blocks to create smooth, rounded curves.</li>
+          </ul>
+        </div>
+
+        <div class="help-section">
+          <h3>Advanced Tools & Features</h3>
+          <ul>
+            <li><strong>Palette Presets:</strong> Save your custom color palettes as presets, or import existing palettes (<code>.pal</code>, <code>.gpl</code>, and <code>.aseprite</code> formats supported).</li>
+            <li><strong>Patterns:</strong> Import PNG images to use as custom brush patterns. You can tile them, snap them to faces, or flip/mirror them for complex designs.</li>
+            <li><strong>Facade Depth Editor:</strong> Add intricate depth details to individual voxel faces without needing to place full blocks.</li>
+            <li><strong>Exporting:</strong> Use the Export ZIP or Export PNG buttons to render out your voxel models for use in Godot or Unity, or image editors.</li>
           </ul>
         </div>
       </div>
